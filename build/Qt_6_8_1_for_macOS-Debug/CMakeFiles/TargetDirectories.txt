@@ -1,0 +1,9 @@
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/atc.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/list_install_components.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/install.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/install/local.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/install/strip.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/atc_autogen_timestamp_deps.dir
+/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug/CMakeFiles/atc_autogen.dir

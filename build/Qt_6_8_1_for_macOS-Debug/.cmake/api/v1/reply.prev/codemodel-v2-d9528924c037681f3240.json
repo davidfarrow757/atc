@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-50e3b073d7dc193cafab.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "atc",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "atc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-atc-Debug-6a4a505ed382eac876df.json",
+					"name" : "atc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "atc_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-atc_autogen-Debug-05b5269de4e5d57ad8b6.json",
+					"name" : "atc_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "atc_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-atc_autogen_timestamp_deps-Debug-e1e0cd69acb1c919f27d.json",
+					"name" : "atc_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/davidfarrow/Desktop/A6/atc/build/Qt_6_8_1_for_macOS-Debug",
+		"source" : "/Users/davidfarrow/Desktop/A6/atc"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
